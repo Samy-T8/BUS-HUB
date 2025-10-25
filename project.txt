@@ -1,0 +1,83 @@
+Connaught_Place 0 DTC201
+Janpath 50 DTC201 1
+India_Gate 100 DTC201 1
+Khan_Market 150 DTC201 1
+Lodhi_Garden 200 DTC201 0
+
+Janpath 0 DTC202
+India_Gate 50 DTC202 1
+Lodhi_Garden 100 DTC202 1
+Safdarjung_Tomb 150 DTC202 1
+AIIMS 200 DTC202 0
+
+Khan_Market 0 DTC203
+Lodhi_Garden 50 DTC203 1
+AIIMS 100 DTC203 1
+South_Extension 150 DTC203 1
+INA_Market 200 DTC203 0
+
+India_Gate 0 DTC204
+Khan_Market 50 DTC204 1
+AIIMS 100 DTC204 1
+Safdarjung_Tomb 150 DTC204 0
+
+South_Extension 0 DTC205
+INA_Market 50 DTC205 1
+Lajpat_Nagar 100 DTC205 1
+Kalkaji_Mandir 150 DTC205 0
+
+Lajpat_Nagar 0 DTC206
+Nehru_Place 50 DTC206 1
+Govindpuri 100 DTC206 1
+Okhla 200 DTC206 0
+
+Govindpuri 0 DTC207
+Okhla 50 DTC207 1
+Sarita_Vihar 100 DTC207 1
+Jasola 150 DTC207 1
+Badarpur_Border 200 DTC207 0
+
+Sarita_Vihar 0 DTC208
+Jasola 50 DTC208 1
+Tughlakabad 100 DTC208 1
+Faridabad_Border 150 DTC208 0
+
+Tughlakabad 0 DTC209
+Badarpur_Border 50 DTC209 1
+Faridabad_Border 100 DTC209 1
+Palwal 150 DTC209 0
+
+Connaught_Place 0 DTC210
+Mandi_House 50 DTC210 1
+ITO 100 DTC210 1
+Indraprastha 150 DTC210 1
+Akshardham 200 DTC210 0
+
+Mandi_House 0 DTC211
+Laxmi_Nagar 50 DTC211 1
+Nirman_Vihar 100 DTC211 1
+Preet_Vihar 150 DTC211 1
+Anand_Vihar 200 DTC211 0
+
+Kalkaji_Mandir 0 DTC212
+Nehru_Place 50 DTC212 1
+Govindpuri 100 DTC212 1
+Okhla 150 DTC212 1
+Jasola 200 DTC212 0
+
+
+    DTC201 40 Connaught_Place 0 1
+    DTC202 40 Janpath 0 1
+    DTC203 40 Khan_Market 0 1
+    DTC204 40 India_Gate 0 1
+    DTC205 40 South_Extension 0 1
+    DTC206 40 Lajpat_Nagar 0 1
+    DTC207 40 Govindpuri 0 1
+    DTC208 40 Sarita_Vihar 0 1
+    DTC209 40 Tughlakabad 0 1
+    DTC210 40 Connaught_Place 0 1
+    DTC211 40 Mandi_House 0 1
+    DTC212 40 Kalkaji_Mandir 0 0
+
+
+
